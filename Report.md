@@ -1,1 +1,9 @@
-Welcome to the experiment wiki!
+# Reporting
+
+The command $display is commonly used by engineers to show information and report results in a verification environment. Controlling the display statements can become difficult as design would require frequent re-compilations and hence it becomes time consuming. 
+
+To overcome such scenarios, UVM Reporting provides a set of displaying commands and methods to change the number and types of print-messaging in any testbench without re-compiling the design.
+
+UVM Reporting arguments:
+
+
