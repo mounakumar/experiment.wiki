@@ -20,7 +20,21 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 Syntax: `uvm_info(ID, message, VERBOSITY)  
 
  ID - a unique id to form a group of messages.  
-
  message - The message text.  
+ VERBOSITY - the verbosity of the message.  
 
- VERBOSITY - the verbosity of the message.
+Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
+
+**`uvm_warning**  
+
+Syntax: `uvm_warning(ID, message)   
+
+**`uvm_error**  
+
+Syntax: `uvm_error(ID, message)
+
+**`uvm_fatal**  
+
+Syntax: `uvm_fatal(ID, message)
+
+
