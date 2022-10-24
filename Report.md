@@ -17,4 +17,4 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **`uvm_info**
 
-
+**Syntax:**``uvm_info(ID, MSG, VERBOSITY)`
