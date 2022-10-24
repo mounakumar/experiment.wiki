@@ -10,3 +10,5 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 * uvm_action 
 * uvm_verbosity
 
+**uvm_severity **
+uvm_severity indicates the importance of the message to be displayed.
