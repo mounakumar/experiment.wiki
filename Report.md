@@ -17,4 +17,10 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **`uvm_info**
 
-` `uvm_info(ID, MSG, VERBOSITY)`
+Syntax: `uvm_info(ID, message, VERBOSITY)  
+
+ ID - a unique id to form a group of messages.  
+
+ message - The message text.  
+
+ VERBOSITY - the verbosity of the message.
