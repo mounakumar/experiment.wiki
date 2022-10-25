@@ -29,20 +29,23 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
     Syntax: `uvm_warning(ID, message)  
 
-    Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE.  
+    It generates the run time warning.
 
 * **`uvm_error**  
 
     Syntax: `uvm_error(ID, message)  
 
-    Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE.   
+    It emits an error severity message.
 
 
 * **`uvm_fatal**  
 
     Syntax: `uvm_fatal(ID, message)
 
-    Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE.  
+    It generates a run-time fatal assertion error, which terminates the simulation. 
 
 
 **Output**
