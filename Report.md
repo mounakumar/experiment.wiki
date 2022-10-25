@@ -12,10 +12,10 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ## uvm_severity   
 
-* uvm_severity indicates the importance of the message to be displayed.  
-* Examples are info, warning, error and fatal.  
+1. uvm_severity indicates the importance of the message to be displayed.  
+2. Examples are info, warning, error and fatal.  
 
-**`uvm_info**
+* **`uvm_info**
 
 Syntax: `uvm_info(ID, message, VERBOSITY)  
 
@@ -25,20 +25,20 @@ Syntax: `uvm_info(ID, message, VERBOSITY)
 
 Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
 
-**`uvm_warning**  
+* **`uvm_warning**  
 
 Syntax: `uvm_warning(ID, message)  
 
 Here by default verbosity is UVM_NONE. 
 
-**`uvm_error**  
+* **`uvm_error**  
 
 Syntax: `uvm_error(ID, message)  
 
 Here by default verbosity is UVM_NONE. 
 
 
-**`uvm_fatal**  
+* **`uvm_fatal**  
 
 Syntax: `uvm_fatal(ID, message)
 
