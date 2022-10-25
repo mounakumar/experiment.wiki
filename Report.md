@@ -27,15 +27,22 @@ Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the
 
 **`uvm_warning**  
 
-Syntax: `uvm_warning(ID, message)   
+Syntax: `uvm_warning(ID, message)  
+
+Here by default verbosity is UVM_NONE. 
 
 **`uvm_error**  
 
-Syntax: `uvm_error(ID, message)
+Syntax: `uvm_error(ID, message)  
+
+Here by default verbosity is UVM_NONE. 
+
 
 **`uvm_fatal**  
 
 Syntax: `uvm_fatal(ID, message)
+
+Here by default verbosity is UVM_NONE. 
 
 
 **Output**
