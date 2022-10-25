@@ -17,32 +17,32 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 * **`uvm_info**
 
-Syntax: `uvm_info(ID, message, VERBOSITY)  
+    Syntax: `uvm_info(ID, message, VERBOSITY)  
 
- ID - a unique id to form a group of messages.  
- message - The message text.  
- VERBOSITY - the verbosity of the message.  
+    ID - a unique id to form a group of messages.  
+    message - The message text.  
+    VERBOSITY - the verbosity of the message.  
 
-Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
+    Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
 
 * **`uvm_warning**  
 
-Syntax: `uvm_warning(ID, message)  
+    Syntax: `uvm_warning(ID, message)  
 
-Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE. 
 
 * **`uvm_error**  
 
-Syntax: `uvm_error(ID, message)  
+    Syntax: `uvm_error(ID, message)  
 
-Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE. 
 
 
 * **`uvm_fatal**  
 
-Syntax: `uvm_fatal(ID, message)
+    Syntax: `uvm_fatal(ID, message)
 
-Here by default verbosity is UVM_NONE. 
+    Here by default verbosity is UVM_NONE. 
 
 
 **Output**
