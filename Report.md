@@ -62,4 +62,8 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **Output**
 
-![severity4](https://user-images.githubusercontent.com/110443214/197713151-3f824243-2e3b-464e-a839-0288f34165f9.png)
+![severity4](https://user-images.githubusercontent.com/110443214/197713151-3f824243-2e3b-464e-a839-0288f34165f9.png)  
+
+
+![sev](https://user-images.githubusercontent.com/110443214/197731385-fc47e604-5205-4f49-9481-279cc79e2afc.png)
+
