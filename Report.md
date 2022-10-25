@@ -48,6 +48,18 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
     It generates a run-time fatal assertion error, which terminates the simulation. 
 
 
+
+**Code**  
+
+        `uvm_warning("TEST", "Warning occured");  
+        `uvm_info("TEST","inoformation severity--1 (info_none)", UVM_NONE);  
+        `uvm_info("TEST","information severity--2 (info_medium)", UVM_MEDIUM);  
+        `uvm_info("TEST","information severity--3 (info_low)", UVM_LOW);  
+        `uvm_error("TEST", "Error 1");  
+        `uvm_error("TEST", "Error 2");   
+        `uvm_fatal("TEST", "A fatal error has occurred")  
+
+
 **Output**
 
 ![severity4](https://user-images.githubusercontent.com/110443214/197713151-3f824243-2e3b-464e-a839-0288f34165f9.png)
