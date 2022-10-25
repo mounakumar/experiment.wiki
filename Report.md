@@ -6,9 +6,9 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ## UVM Reporting arguments
 
-* uvm_severity
+* uvm_severity  
+* uvm_verbosity  
 * uvm_action 
-* uvm_verbosity
 
 ## uvm_severity   
 
