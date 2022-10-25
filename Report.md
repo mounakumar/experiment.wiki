@@ -10,6 +10,10 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 * uvm_verbosity  
 * uvm_action 
 
+
+![seve1](https://user-images.githubusercontent.com/110443214/197740738-4f4d1000-af6a-4fe6-8939-2e6ccf39a327.png)
+
+
 ## uvm_severity   
 
 1. uvm_severity indicates the importance of the message to be displayed.  
