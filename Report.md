@@ -41,3 +41,5 @@ Syntax: `uvm_fatal(ID, message)
 **Output**
 
 ![severity3](https://user-images.githubusercontent.com/110443214/197712793-2ffbf610-4b03-4678-902d-cd84cb836634.png)
+
+![severity4](https://user-images.githubusercontent.com/110443214/197713151-3f824243-2e3b-464e-a839-0288f34165f9.png)
