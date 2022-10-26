@@ -114,7 +114,7 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
       uvm_report_info("TEST","inoformation severity--1 (info_none)", UVM_NONE,`__FILE__,`__LINE__);
       uvm_report_error("TEST", "Error 1",UVM_NONE,`__FILE__,`__LINE__);
       uvm_report_warning("TEST", "Warning occured", UVM_NONE,`__FILE__,`__LINE__);
-      uvm_report_fatal("TEST", "A fatal error has occurred",UVM_NONE,`__FILE__,`__LINE__);
+      uvm_report_fatal("TEST", "A fatal error has occurred", UVM_NONE,`__FILE__,`__LINE__);
 
 **Output**  
 
@@ -122,8 +122,10 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 
 * In the above code snippet, observe that in first method, we didn't use file and line, so in the output there is no filename and line number.  
-* In the second method, there is a presence of `__FILE__ , 
-`__LINE__ . So in the output there is a filename and line number.  
+* In the second method, there is a presence of file and line macro . So in the output there is a filename and line number.  
 * In remaining method we used file and line, so we'll get filename and line number.  
 * And for error, warning and fatal method, we can use any verbosity.   
 
+**NOTE**
+
+The main difference between severities and its method is, in output, i.e in severities we'll get filename and line number without mention its macros, but in case of function we'll not get without using macros.   
