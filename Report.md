@@ -25,9 +25,11 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
     ID - a unique id to form a group of messages.  
     message - The message text.  
-    VERBOSITY - the verbosity of the message.  
+    VERBOSITY - the verbosity of the message. 
 
     Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
+
+**Note:** In place of ID, we can use get_full_name(), get_type_name(), get_name().
 
 * **`uvm_warning**  
 
