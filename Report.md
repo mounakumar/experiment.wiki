@@ -21,7 +21,7 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 * **`uvm_info**
 
-    Syntax: `uvm_info(ID, message, VERBOSITY)  
+    Syntax: `uvm_info(ID, message, VERBOSITY); 
 
     ID - a unique id to form a group of messages.  
     message - The message text.  
@@ -31,14 +31,14 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 * **`uvm_warning**  
 
-    Syntax: `uvm_warning(ID, message)  
+    Syntax: `uvm_warning(ID, message);  
 
     Here by default verbosity is UVM_NONE.  
     It generates the run time warning.
 
 * **`uvm_error**  
 
-    Syntax: `uvm_error(ID, message)  
+    Syntax: `uvm_error(ID, message);  
 
     Here by default verbosity is UVM_NONE.   
     It emits an error severity message.
@@ -46,7 +46,7 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 * **`uvm_fatal**  
 
-    Syntax: `uvm_fatal(ID, message)
+    Syntax: `uvm_fatal(ID, message);
 
     Here by default verbosity is UVM_NONE.  
     It generates a run-time fatal error, which terminates the simulation. 
@@ -91,3 +91,11 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ---
 
+## UVM severity methods
+
+1. uvm_report_info(ID, message, VERBOSITY, filename, line);
+
+   ID - a unique id to form a group of messages.
+   message - The message text
+   verbosity - the verbosity of the message.
+   filename/line - If required to print filename and line number from where the message is issued, use macros, ``__FILE__ and `__LINE__`.
