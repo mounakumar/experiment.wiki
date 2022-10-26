@@ -29,8 +29,6 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
     Calls uvm_report_info if VERBOSITY is lower than the configured verbosity of the associated reporter.  
 
-**Note:** In place of ID, we can use get_full_name(), get_type_name(), get_name().
-
 * **`uvm_warning**  
 
     Syntax: `uvm_warning(ID, message)  
@@ -51,7 +49,7 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
     Syntax: `uvm_fatal(ID, message)
 
     Here by default verbosity is UVM_NONE.  
-    It generates a run-time fatal assertion error, which terminates the simulation. 
+    It generates a run-time fatal error, which terminates the simulation. 
 
 
 
@@ -73,5 +71,23 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ![sev](https://user-images.githubusercontent.com/110443214/197731385-fc47e604-5205-4f49-9481-279cc79e2afc.png)  
 
+**Note:** In place of ID, we can use get_full_name(), get_type_name(), get_name(). These are built in methods.
 
+**Code**
+
+       `uvm_info("TEST","inoformation severity--1 (info_none)", UVM_NONE);
+       `uvm_info(get_name(),"get_name() information severity--3 (info_low)", UVM_LOW);
+       `uvm_info(get_full_name(),"get_full_name() inoformation severity--1 (info_none)", UVM_NONE);
+       `uvm_info(get_type_name(),"get_type_name() information severity--2 (info_medium)", UVM_MEDIUM);
+
+**Output**
+
+
+* In the above code snippet, we can observe that we've used TEST as first severity ID, where we'll get that ID name in output.  
+* In second, we used get_name(), where we'll get full hierarchy of the testbench, i.e uvm_test_top.  
+* In third, we used get_full_name(), which is same as get_name().  
+* At last, we used get_type_name(), where we'll get only class name which we created.  
+
+
+---
 
