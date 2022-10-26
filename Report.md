@@ -82,11 +82,13 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 **Output**
 
+![get1](https://user-images.githubusercontent.com/110443214/197986502-be8b80dd-84ca-4b9d-ad14-5c19c4481651.png)
+
 
 * In the above code snippet, we can observe that we've used TEST as first severity ID, where we'll get that ID name in output.  
-* In second, we used get_name(), where we'll get full hierarchy of the testbench, i.e uvm_test_top.  
+* In second, we used get_name(), where we'll get full hierarchy of the testbench, i.e [uvm_test_top].  
 * In third, we used get_full_name(), which is same as get_name().  
-* At last, we used get_type_name(), where we'll get only class name which we created.  
+* At last, we used get_type_name(), where we'll get only class name which we created, i.e [test].  
 
 
 ---
@@ -115,6 +117,9 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
       uvm_report_fatal("TEST", "A fatal error has occurred",UVM_NONE,`__FILE__,`__LINE__);
 
 **Output**  
+
+![sev1](https://user-images.githubusercontent.com/110443214/197986590-1d3b2e3a-51b4-4045-b9c1-2c3d0398f9e1.png)
+
 
 * In the above code snippet, observe that in first method, we didn't use file and line, so in the output there is no filename and line number.  
 * In the second method, there is a presence of `__FILE,`__LINE. So in the output there is a filename and line number.  
