@@ -95,18 +95,18 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 ## UVM severity methods
 
-1. uvm_report_info(ID, message, VERBOSITY, filename, line);
+* uvm_report_info(ID, message, VERBOSITY, filename, line);
 
    ID - a unique id to form a group of messages.  
    message - The message text  
    verbosity - the verbosity of the message.  
-   filename/line - If required to print filename and line number from where the message is issued, use macros, `__FILE__ and `__LINE__ .    
+   filename/line - If required to print filename and line number from where the message is issued, use macros, `__FILE__, `__LINE__.    
 
-2. uvm_report_warning(ID, message, VERBOSITY, filename, line);  
+* uvm_report_warning(ID, message, VERBOSITY, filename, line);  
 
-3. uvm_report_error(ID, message, VERBOSITY, filename, line);  
+* uvm_report_error(ID, message, VERBOSITY, filename, line);  
 
-4. uvm_report_fatal(ID, message, VERBOSITY, filename, line);  
+* uvm_report_fatal(ID, message, VERBOSITY, filename, line);  
 
 **code**  
 
