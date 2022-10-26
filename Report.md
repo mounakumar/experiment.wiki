@@ -95,7 +95,29 @@ To overcome such scenarios, UVM Reporting provides a set of displaying commands 
 
 1. uvm_report_info(ID, message, VERBOSITY, filename, line);
 
-   ID - a unique id to form a group of messages.
-   message - The message text
-   verbosity - the verbosity of the message.
-   filename/line - If required to print filename and line number from where the message is issued, use macros, ``__FILE__ and `__LINE__`.
+   ID - a unique id to form a group of messages.  
+   message - The message text  
+   verbosity - the verbosity of the message.  
+   filename/line - If required to print filename and line number from where the message is issued, use macros, `__FILE__ and `__LINE__ .    
+
+2. uvm_report_warning(ID, message, VERBOSITY, filename, line);  
+
+3. uvm_report_error(ID, message, VERBOSITY, filename, line);  
+
+4. uvm_report_fatal(ID, message, VERBOSITY, filename, line);  
+
+**code**  
+
+      uvm_report_info("TEST","inoformation severity--1 (info_none)", UVM_NONE);
+      uvm_report_info("TEST","inoformation severity--1 (info_none)", UVM_NONE,`__FILE__,`__LINE__);
+      uvm_report_error("TEST", "Error 1",UVM_NONE,`__FILE__,`__LINE__);
+      uvm_report_warning("TEST", "Warning occured", UVM_NONE,`__FILE__,`__LINE__);
+      uvm_report_fatal("TEST", "A fatal error has occurred",UVM_NONE,`__FILE__,`__LINE__);
+
+**Output**  
+
+* In the above code snippet, observe that in first method, we didn't use file and line, so in the output there is no filename and line number.  
+* In the second method, there is a presence of `__FILE,`__LINE. So in the output there is a filename and line number.  
+* In remaining method we used file and line, so we'll get filename and line number.  
+* And for error, warning and fatal method, we can use any verbosity.   
+
