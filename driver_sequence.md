@@ -1,7 +1,7 @@
 ## Using get and put methods in driver
 
-![get_put](https://user-images.githubusercontent.com/110443214/198506289-f565af0b-7dff-4bb0-8058-d24aef46e57d.jpg)
-  
+![get_put](https://user-images.githubusercontent.com/110443214/198507370-7328a4de-3a3f-4cdd-bf21-3c2c0128582c.jpg)  
+                                        
                                         Figure.1. get() and put() method  
 
 
