@@ -1,16 +1,90 @@
-## Using get and put methods in driver
+![get_next1](https://user-images.githubusercontent.com/110443214/199060068-fda57227-0de5-4c64-a918-55a3bf7fab0d.png)
 
-![get_put](https://user-images.githubusercontent.com/110443214/198507370-7328a4de-3a3f-4cdd-bf21-3c2c0128582c.jpg)  
-                                        
-                                        Figure.1. get() and put() method  
+                                 Figure.2.Output of sequence driver handshake mechanism
 
+**Code snippet**
 
+**Transaction class**
 
-* Create a sequence item and register in the factory using the create_item function call.   
-* The wait_for_grant issues the request to the sequencer and wait for the grant from the sequencer. It returns when the sequencer has granted the sequence.  
-* Randomize the sequence item and send it to the sequencer using send_request call. There should not be any simulation time delay between wait_for_grant and send_request method call.   
-* The sequencer forwards the sequence item to the driver with the help of REQ FIFO. This unblocks the get() call and the driver receives the sequence item.  
-* The wait_for_item_done() call from the sequence gets blocked until the driver calls the get method.  
-* Once the get method is called, the wait_for_item_done() call from sequence gets unblocked immediately without caring about driving the signal from DUT.  
-* The get_response call is necessary to call that completes the communication. The get_response method is blocked until the driver calls put(RSP).  
-* In the meantime, the driver drives the sequence item to the DUT using a virtual interface handle. Once it is completed, the put(RSP) method is called. This unblocks the get_response method from the sequence. The RSP item is communicated to the sequence by a sequencer with help of RSP FIFO.
+      class transaction extends uvm_sequence_item;
+      rand bit [3:0] a;
+      rand bit [3:0] b;
+      bit [4:0] y;
+
+      function new(input string name = "transaction");
+      super.new(name);
+      endfunction
+
+      `uvm_object_utils_begin(transaction)
+      `uvm_field_int(a,UVM_DEFAULT)
+      `uvm_field_int(b,UVM_DEFAULT)
+      `uvm_field_int(y,UVM_DEFAULT)
+      `uvm_object_utils_end
+
+       endclass  
+
+**Sequence class**
+
+       class sequence1 extends uvm_sequence#(transaction);
+       `uvm_object_utils(sequence1)
+        transaction trans;
+
+       function new(string name = "sequence1");
+       super.new(name);    
+       endfunction
+
+       virtual task body();
+       begin
+
+       //creating an item 
+
+       trans = transaction::type_id::create("trans");
+
+       `uvm_info("Sequence","Sequence item is created",UVM_NONE)
+
+        wait_for_grant();
+        `uvm_info("Sequence","Grant received now randomizing the data",UVM_NONE)
+        
+        assert(trans.randomize());
+        `uvm_info("Sequence",$sformatf("randomised value, a:%0d , b:%0d" ,trans.a,trans.b), UVM_NONE);
+        `uvm_info("Sequence","Randmization done and now sent request to driver",UVM_NONE)
+        
+        send_request(trans);
+        `uvm_info("Sequence","Waiting for item done response from driver",UVM_NONE);
+       
+        wait_for_item_done();
+        `uvm_info("Sequence","Ack.recieved from driver,Sequence ended",UVM_NONE)
+         
+        end
+        endtask
+
+        endclass
+
+**Driver class**
+
+       class driver extends uvm_driver#(transaction);
+       `uvm_component_utils(driver)
+       transaction trans;
+
+       function new(input string name = "DRV", uvm_component parent);
+       super.new(name,parent);
+       endfunction
+
+       virtual task run_phase(uvm_phase phase); 
+       trans = transaction::type_id::create("trans");
+       forever begin
+     
+      `uvm_info("Driver", "Waiting for data from sequencer", UVM_NONE);
+       
+       //get an item from sequencer using get_next method
+       seq_item_port.get_next_item(req);
+       `uvm_info("Driver", $sformatf("Start driving data, a : %0d b:%0d", req.a, req.b), UVM_NONE);
+
+       //call the item_done method to send the request item back to sequencer
+       seq_item_port.item_done();     
+       `uvm_info("Driver", $sformatf("Finish driving data, a : %0d b:%0d", req.a, req.b), UVM_NONE);
+     
+       end
+       endtask
+
+       endclass
