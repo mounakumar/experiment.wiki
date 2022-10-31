@@ -1,6 +1,3 @@
-![get_next1](https://user-images.githubusercontent.com/110443214/199060068-fda57227-0de5-4c64-a918-55a3bf7fab0d.png)
-
-                                 Figure.2.Output of sequence driver handshake mechanism
 
 **Code snippet**
 
@@ -89,3 +86,20 @@
        endtask
 
        endclass
+
+
+**Output**
+
+Below figure shows the output of Driver sequence handshake mechanism.  
+
+![get_next1](https://user-images.githubusercontent.com/110443214/199060068-fda57227-0de5-4c64-a918-55a3bf7fab0d.png)
+
+                                 Figure.2.Output of sequence driver handshake mechanism
+
+* Initially the driver is waiting for data from the sequence through sequencer using TLM ports.  
+* In sequence class the sequence items are created using create method.  
+* When the sequencer receives the wait_for_grant call, it sends to sequence block and the data gets randomized.  
+* After randomization i.e a and b value, the request is send to driver through sequencer and it is waiting for item_done response from driver.  
+* Then the driver starts driving data and after finishes, the driver will wait for the next data from the sequence and at the same time driver will send acknowledgement to sequencer as item done.
+* After these process, then it will create next item.
+
