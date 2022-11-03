@@ -4,36 +4,40 @@ The uvm_event class is an extension of the uvm_event_base class. The uvm_event_b
 
 Events are static objects useful for synchronization between the process. Event operations are of two staged processes in which one process will trigger the event, and the other processes will wait for an event to be triggered.  
 
+![uvm_event-hierarchy1](https://user-images.githubusercontent.com/110443214/199658538-f856caf0-a020-45f7-b244-caa7fa96ecfa.jpg)
+
+                                            Figure.1.uvm_event hierarchy
+
 
 ## UVM Event Methods
 
-* new; Creates a new event object
+* **new** - Creates a new event object
 
-* wait_trigger; Waits for an event to be triggered
+* **wait_trigger** - Waits for an event to be triggered
 
-* wait_ptrigger; Waits for a persistent trigger of the event, avoids race conditions
+* **wait_ptrigger** - Waits for a persistent trigger of the event, avoids race conditions
 
-* wait_on; Waits for the event to be activated for the first time, returns immediately if the event is already triggered
+* **wait_on** - Waits for the event to be activated for the first time, returns immediately if the event is already triggered
 
-* wait_off; Returns if the event is off, else waits for the event turned off via reset event call
+* **wait_off** - Returns if the event is off, else waits for the event turned off via reset event call
 
-* is_on; Returns 1 if the event has triggered
+* **is_on** - Returns 1 if the event has triggered
 
-* is_off; Returns 1 if the event has not been triggered
+* **is_off** - Returns 1 if the event has not been triggered
 
-* reset; resets the event to its off state
+* **reset** - resets the event to its off state
 
-* get_trigger_time; Returns the last time at which the event got triggered is_on is_off reset
+* **get_trigger_time** - Returns the last time at which the event got triggered is_on is_off reset
 
 * get_num_waiters; Returns the number of processes waiting on the event
 
 
 **UVM Event Syntax**
 
-`uvm_event event_name;` // Event declaration
+       event_name; // Event declaration
 
-`event_name = new();` // Creating an event
+       event_name = new(); // Creating an event
 
-`event_name.trigger();`      // Triggering event
+       event_name.trigger();  // Triggering event
 
-`event_name.wait_trigger();`  // Waiting for event trigger
+       event_name.wait_trigger(); // Waiting for event trigger
