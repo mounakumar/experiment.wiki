@@ -1,8 +1,12 @@
 # UVM Pool 
 
-![POOL](https://user-images.githubusercontent.com/110443214/199667161-dc3065cc-28a9-4cbb-8bae-ccb27bd8e365.png)
 
 The uvm_pool is a parameterized class that implements a pool data structure same as System Verilog associative array and it can be allocated based on demand. The items in the pool can be shared across different verification components as pass by reference. On copying the uvm_pool object, it copies the class handle instead of copying an entire associative array.
+
+![POOL](https://user-images.githubusercontent.com/110443214/199667161-dc3065cc-28a9-4cbb-8bae-ccb27bd8e365.png)
+
+                                 Figure.1.uvm_pool hierarchy
+
 
 **uvm_pool class declaration:**
 
@@ -22,7 +26,7 @@ Events are static objects useful for synchronization between the process. Event 
 
 ![event1](https://user-images.githubusercontent.com/110443214/199667079-714bf152-02b2-4b1e-9f7a-f781620c928b.png)
                                             
-                                 Figure.1.uvm_event hierarchy
+                                 Figure.2.uvm_event hierarchy
 
 **UVM Event Syntax**
 
