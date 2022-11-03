@@ -25,26 +25,6 @@ function | reset | Resets event to its off state. No callbacks are called during
 function | get_num_waiters | Returns the number of processes waiting on that event.
 function | cancel | Decrement the number of waiters at the event.
 
-* **new** - Creates a new event object
-
-* **wait_trigger** - Waits for an event to be triggered
-
-* **wait_ptrigger** - Waits for a persistent trigger of the event, avoids race conditions
-
-* **wait_on** - Waits for the event to be activated for the first time, returns immediately if the event is already triggered
-
-* **wait_off** - Returns if the event is off, else waits for the event turned off via reset event call
-
-* **is_on** - Returns 1 if the event has triggered
-
-* **is_off** - Returns 1 if the event has not been triggered
-
-* **reset** - resets the event to its off state
-
-* **get_trigger_time** - Returns the last time at which the event got triggered is_on is_off reset
-
-* **get_num_waiters** - Returns the number of processes waiting on the event
-
 
 **UVM Event Syntax**
 
@@ -55,6 +35,7 @@ function | cancel | Decrement the number of waiters at the event.
        event_name.trigger();  // Triggering event
 
        event_name.wait_trigger(); // Waiting for event trigger
+
 
 
 
