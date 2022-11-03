@@ -15,24 +15,8 @@ The uvm_pool is a parameterized class that implements a pool data structure same
 
 ## uvm_pool methods
 
-Function | Description
--- | --
-| Creates a new pool with the given name  
- () | Returns the singleton global pool for the item type, T
- (KEY key) | Returns the specified item instance from global pool
- (KEY key) | Returns item with the given key if one exists, else a new item will be created and returned
- (KEY key, T item) | Adds the given key value pair to the pool if key does not exist, else it will be overwritten
-() | Returns the number of keys stored in the pool
- (KEY key) | Removes the item with the given key from the pool
- (KEY key) | Returns 1 if an item with the given key already exists in the pool, else returns 0
- (ref KEY key) | Returns the key of the first item in the pool via ref argument
- (ref KEY key) | Returns key of the last item in the pool via ref argument
- (ref KEY key) | Returns key of the next item in the pool via ref argument
- (ref KEY key) | Removes key of the previous item in the pool via ref argument
-
-
-Function | Description
--- | --
+Method | Function | Description
+-- | -- | --
 **new** | function new (string name = "") | Creates a new pool with the given name
 **get_global_pool** | static function this_type get_global_pool () | Returns the singleton global pool for the item type, T
 **get_global** | static function T get_global (KEY key) | Returns the specified item instance from global pool
