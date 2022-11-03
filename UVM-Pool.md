@@ -1,4 +1,4 @@
-##uvm_event
+## uvm_event
 
 The uvm_event class is an extension of the uvm_event_base class. The uvm_event_base class is a wrapper class around the SystemVerilog event construct. uvm_event_base class is an abstract class.
 
