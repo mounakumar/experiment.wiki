@@ -30,9 +30,6 @@ virtual function int last (ref KEY key) | Returns key of the last item in the po
 virtual function int next (ref KEY key) | Returns key of the next item in the pool via ref argument
 virtual function int prev (ref KEY key) | Removes key of the previous item in the pool via ref argument
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 
