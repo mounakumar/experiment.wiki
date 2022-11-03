@@ -31,6 +31,9 @@ Method | Function | Description
 **prev** | virtual function int prev (ref KEY key) | Removes key of the previous item in the pool via ref argument
 
 
+![uvm_pool1](https://user-images.githubusercontent.com/110443214/199717582-c87093f0-d025-4969-9ca4-a825efd5c71d.png)
+
+                                 Figure.2.Output of uvm_pool methods
 
 
 
@@ -43,7 +46,7 @@ Events are static objects useful for synchronization between the process. Event 
 
 ![event1](https://user-images.githubusercontent.com/110443214/199667079-714bf152-02b2-4b1e-9f7a-f781620c928b.png)
                                             
-                                 Figure.2.uvm_event hierarchy
+                                 Figure.3.uvm_event hierarchy
 
 **UVM Event Syntax**
 
