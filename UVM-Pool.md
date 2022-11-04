@@ -30,13 +30,35 @@ Method | Function | Description
 **next** | virtual function int next (ref KEY key) | Returns key of the next item in the pool via ref argument
 **prev** | virtual function int prev (ref KEY key) | Removes key of the previous item in the pool via ref argument
 
+                               Tabular column.2.uvm_pool methods
+
+Below figure shows the output of uvm_pool methods.  
 
 ![uvm_pool1](https://user-images.githubusercontent.com/110443214/199717582-c87093f0-d025-4969-9ca4-a825efd5c71d.png)
 
                                  Figure.2.Output of uvm_pool methods
 
+* Items created in pool is BJT:1 , kachori:2 , silicon_crew:3.
 
+* uvm_pool name given here is pool_name.
 
+* pool_name.exists("kachori"), this will return 1 because kachori is there in pool.
+
+* pool_name.exists("five"), this will return 0 because five is not there in pool
+
+* pool_name.num(), this gives the number of items in pool, i.e 3.
+
+* pool_name.get("silicon_crew"), this gives the id we're giving i.e 3.
+
+* pool_name.prev(team), here the output is kachori, because before we've set team to silicon_crew, previous team of silicon_crew is kachori.
+
+* pool_name.next(team), here the output is silicon_crew, because before we've set team to kachori , next team of kachori is silicon_crew.
+
+* pool_name.first(team), this gives first item in pool, i.e BJT.
+
+* pool_name.last(team), this gives last item in pool, i.e silicon_crew.
+
+* pool_name.delete("kachori"), this will delete kachori from the pool.
 
 ## uvm_event
 
