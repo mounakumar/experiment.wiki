@@ -1,5 +1,7 @@
 
-![Untitled1](https://user-images.githubusercontent.com/110443214/206110426-643500e8-ced3-4087-a73b-c26ad4a354a3.png)
+![apb_fsm drawio (4)](https://user-images.githubusercontent.com/110443214/206110893-dc1941b6-37d0-4bd3-988f-b00613187400.png)
+
+
 
 
 1.**IDLE**This is the default state of the APB. 
