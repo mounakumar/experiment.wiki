@@ -1,4 +1,6 @@
-![Untitled](https://user-images.githubusercontent.com/110443214/206109172-948a5bcb-bbad-4f12-944c-e93604b6ee26.png)
+
+![Untitled1](https://user-images.githubusercontent.com/110443214/206110426-643500e8-ced3-4087-a73b-c26ad4a354a3.png)
+
 
 1.**IDLE**This is the default state of the APB. 
 
