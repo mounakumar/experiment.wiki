@@ -4,12 +4,18 @@
 
 
 
-1.**IDLE**This is the default state of the APB, where PSELx=0 and PENABLE=0. 
+**1.IDLE**   
 
-2.**SETUP**When a transfer is required the bus moves into the SETUP state, where the appropriate select signal, PSELx, is asserted. The bus only remains in the SETUP state for one clock cycle and always moves to the ACCESS state on the next 
+This is the default state of the APB, where PSELx=0 and PENABLE=0. 
+
+**2.SETUP**
+
+ When a transfer is required the bus moves into the SETUP state, where the appropriate select signal, PSELx, is asserted. The bus only remains in the SETUP state for one clock cycle and always moves to the ACCESS state on the next 
 rising edge of the clock.
 
-3.**ACCESS**The enable signal, PENABLE, is asserted in the ACCESS state. The address, 
+**3.ACCESS** 
+
+The enable signal, PENABLE, is asserted in the ACCESS state. The address, 
 write, select, and write data signals must remain stable during the transition from 
 the SETUP to ACCESS state.  
 Exit from the ACCESS state is controlled by the PREADY signal from the slave:  
