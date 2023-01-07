@@ -2,7 +2,7 @@
 
 https://www.geeksforgeeks.org/difference-between-volatile-memory-and-non-volatile-memory/  
 
-##SRAM DRAM
+## SRAM DRAM
 
 https://www.geeksforgeeks.org/difference-between-sram-and-dram/
 
