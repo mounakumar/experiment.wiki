@@ -8,6 +8,15 @@
 
 * Adaptable as it can adapt to the needs of various slave devices.
 
+## Advantages of using I2C over SPI
+
+* I2C is half duplex communication and SPI is full duplex communication.
+
+* I2C supports multi master and multi slave and SPI supports single master.
+
+* I2C is a two wire protocol and SPI is a four wire protocol.
+
+* I2C supports clock stretching and SPI does not have clock stretching.
 
 ## Disadvantages of using I2C
 
